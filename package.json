@@ -1,0 +1,10 @@
+{
+  "name": "etsy-api-example",
+  "version": "1.0.0",
+  "description": "Example Node.js script to fetch product details from the Etsy API",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js"
+  }
+}
